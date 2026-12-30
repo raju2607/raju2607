@@ -1,153 +1,129 @@
-<!-- PROFILE BANNER -->
+<!-- ANIMATED PROFILE BANNER -->
 
-<img width="100%" src="assets/banner.png" alt="Devandla Raju | Java Full Stack Developer">
-
-<br>
-
-<!-- PROFILE INTRODUCTION -->
-
-<table>
-<tr>
-<td width="160" align="center">
-
-<img src="https://github.com/raju2607.png?size=240" width="130" alt="Devandla Raju">
-
-</td>
-
-<td>
-
-### Devandla Raju
-
-**Java Full Stack Developer | Hyderabad, India**
-
-I build scalable web applications, RESTful APIs and database-driven
-solutions using Java, Spring Boot, React.js and MySQL.
-
-🎓 B.Tech Computer Science and Engineering — 2026
-
-💼 6 Months of Java Full Stack Internship Experience
-
-🟢 Open to Software Development Opportunities
-
-[LinkedIn](https://www.linkedin.com/in/devandla-raju-b03067279/) •
-[Email](mailto:devandlaraju26@gmail.com) •
-[HackerRank](https://www.hackerrank.com/profile/devandla_raju691) •
-[LeetCode](https://leetcode.com/u/devandla_raju6971/)
-
-</td>
-</tr>
-</table>
+<img width="100%" src="assets/intro.gif" alt="Devandla Raju - Java Full Stack Developer">
 
 <br>
 
-## About Me
+<div align="center">
 
-I am a Computer Science Engineering graduate passionate about
-backend engineering, application development and problem-solving.
+<a href="https://www.linkedin.com/in/devandla-raju-b03067279/">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="mailto:devandlaraju26@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+<a href="https://www.hackerrank.com/profile/devandla_raju691">
+<img src="https://img.shields.io/badge/HackerRank-00875A?style=for-the-badge&logo=hackerrank&logoColor=white"/>
+</a>
+<a href="https://leetcode.com/u/devandla_raju6971/">
+<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
+</a>
 
-My experience includes developing RESTful APIs, integrating
-relational databases, building responsive applications and
-troubleshooting application issues.
-
-I enjoy transforming real-world requirements into functional,
-maintainable software solutions.
-
-- **Currently Building** — SupportDesk AI
-- **Currently Learning** — Spring Security, Microservices and Docker
-- **Interested In** — Backend Engineering and System Design
-- **Looking For** — Java Developer and Full Stack Developer roles
-- **Location** — Hyderabad, India
+</div>
 
 <br>
 
-## Technology Stack
+## 👨‍💻 About Me
+
+I am a Java Full Stack Developer and Computer Science Engineering
+graduate with six months of hands-on internship experience.
+
+I enjoy building backend services, developing RESTful APIs,
+designing responsive web applications and solving real-world
+problems through technology.
+
+- 🎓 B.Tech in Computer Science and Engineering — 2026
+- 💼 Java Full Stack Intern at VCUBE Software Solutions
+- 🔭 Currently developing **SupportDesk AI**
+- 🌱 Exploring Spring Security, Microservices and Docker
+- 💡 Interested in Backend Engineering and System Design
+- 📍 Hyderabad, India
+- 🟢 Open to Software Development Opportunities
+
+---
+
+## 🚀 Technology Stack
 
 ### Programming Languages
 
 <p>
-<img src="https://skillicons.dev/icons?i=java,js" />
+<img src="https://skillicons.dev/icons?i=java,js&theme=dark"/>
 </p>
 
 ### Backend Development
 
 <p>
-<img src="https://skillicons.dev/icons?i=spring,hibernate,maven" />
+<img src="https://skillicons.dev/icons?i=spring,hibernate,maven&theme=dark"/>
 </p>
 
 ### Frontend Development
 
 <p>
-<img src="https://skillicons.dev/icons?i=react,html,css,bootstrap" />
+<img src="https://skillicons.dev/icons?i=react,html,css,bootstrap&theme=dark"/>
 </p>
 
-### Database & Development Tools
+### Database & Developer Tools
 
 <p>
-<img src="https://skillicons.dev/icons?i=mysql,git,github,eclipse,vscode,postman" />
+<img src="https://skillicons.dev/icons?i=mysql,git,github,eclipse,vscode,postman&theme=dark"/>
 </p>
 
-<br>
+---
 
-## Featured Projects
+## 💻 Featured Projects
 
 <table>
 <tr>
 
 <td width="50%" valign="top">
 
-<img src="assets/employix.png" width="100%" alt="Employix">
-
-### Employix
-
-**Employee Management System**
-
-A full stack web application designed to simplify employee
-management and workforce administration.
-
-**Key Features**
-
-- Employee CRUD operations
-- Employee search and filtering
-- Interactive dashboard
-- Payroll overview
-- Form and salary validation
-- REST API integration
-
-**Technologies**
-
-`Java` `Spring Boot` `React.js` `MySQL`
-
-[View Project ↗](https://github.com/raju2607/Employix)
-
-</td>
-
-<td width="50%" valign="top">
-
-<img src="assets/support.png" width="100%" alt="SupportDesk AI">
-
-### SupportDesk AI
+### 🎫 SupportDesk AI
 
 **Customer Support Management System**
 
-A ticket management application designed to organize customer
-requests and simplify support operations.
+A web application designed to simplify customer support
+operations and ticket management.
 
-**Key Features**
-
+- RESTful API development
 - Ticket creation and tracking
-- Priority management
-- Ticket status management
+- Priority-based management
 - Dashboard analytics
+- Input validation
 - Exception handling
-- Request validation
 
-**Technologies**
+**Tech Stack**
 
 `Java` `Spring Boot` `JPA` `MySQL`
 
 **Status:** In Development
 
-[View Project ↗](https://github.com/raju2607/SupportDesk-AI-)
+[View Repository ↗](https://github.com/raju2607/SupportDesk-AI-)
+
+</td>
+
+<td width="50%" valign="top">
+
+### 👥 Employix
+
+**Employee Management System**
+
+A full stack application designed to manage employee
+records and workforce information.
+
+- Employee CRUD operations
+- Search and filtering
+- Interactive dashboard
+- Payroll overview
+- Salary validation
+- REST API integration
+
+**Tech Stack**
+
+`Java` `Spring Boot` `React.js` `MySQL`
+
+**Status:** Implemented
+
+[View Repository ↗](https://github.com/raju2607/Employix)
 
 </td>
 
@@ -156,13 +132,13 @@ requests and simplify support operations.
 
 <div align="center">
 
-### [Explore All My Projects →](https://github.com/raju2607?tab=repositories)
+[**Explore All Repositories →**](https://github.com/raju2607?tab=repositories)
 
 </div>
 
-<br>
+---
 
-## Professional Experience
+## 💼 Professional Experience
 
 ### VCUBE Software Solutions
 
@@ -170,13 +146,13 @@ requests and simplify support operations.
 
 - Developed RESTful APIs using Java and Spring Boot.
 - Integrated MySQL databases using Spring JDBC and JPA.
-- Developed responsive interfaces using JavaScript and Bootstrap.
-- Troubleshot application issues through debugging and log analysis.
+- Built responsive interfaces using JavaScript and Bootstrap.
+- Investigated application issues through debugging and log analysis.
 - Worked with Git and Maven for application development.
 
-<br>
+---
 
-## Technical Expertise
+## 🧠 Technical Expertise
 
 | Category | Technologies |
 |:---|:---|
@@ -188,64 +164,57 @@ requests and simplify support operations.
 | Tools | Git, GitHub, Maven, Eclipse, VS Code |
 | Fundamentals | DSA, DBMS, Object-Oriented Programming |
 
-<br>
+---
 
-## Education
+## 🎓 Education
 
-### GITAM University, Hyderabad
+**GITAM University, Hyderabad**
 
-**Bachelor of Technology in Computer Science and Engineering**
+Bachelor of Technology in Computer Science and Engineering
 
-2022 – 2026
+2022 — 2026
 
-<br>
+---
 
-## Certifications
+## 🏆 Certifications
 
-| Certification | Organization |
-|:---|:---|
-| Technology Job Simulation | Deloitte – Forage |
-| GenAI-Powered Data Analytics | Forage |
-| Generative AI Automation | Infosys Springboard |
-| ReactJS, JavaScript and Node.js | Infosys Springboard |
+- Technology Job Simulation — Deloitte (Forage)
+- GenAI-Powered Data Analytics — Forage
+- Generative AI Automation — Infosys Springboard
+- ReactJS, JavaScript and Node.js — Infosys Springboard
 
-<br>
+---
 
-## Coding Profiles
+## 🎯 Currently Exploring
 
-<div align="center">
-
-<a href="https://www.hackerrank.com/profile/devandla_raju691">
-<img src="https://img.shields.io/badge/HackerRank-00875A?style=for-the-badge&logo=hackerrank&logoColor=white"/>
-</a>
-
-<a href="https://leetcode.com/u/devandla_raju6971/">
-<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
-</a>
-
-</div>
-
-<br>
+- Spring Security and JWT Authentication
+- Microservices Architecture
+- Docker and Containerization
+- AWS Cloud Fundamentals
+- System Design
+- Data Structures and Algorithms
 
 ---
 
 <div align="center">
 
-## Let's Connect
+## 🤝 Let's Connect
 
-Open to Java Development, Backend Engineering and Full Stack
-Development opportunities across India.
+Open to Java Development, Backend Engineering and
+Full Stack Development opportunities across India.
 
-<a href="https://www.linkedin.com/in/devandla-raju-b03067279/">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
+**📧 devandlaraju26@gmail.com**
 
-<a href="mailto:devandlaraju26@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
+[LinkedIn](https://www.linkedin.com/in/devandla-raju-b03067279/)
+&nbsp; • &nbsp;
+[GitHub](https://github.com/raju2607)
+&nbsp; • &nbsp;
+[HackerRank](https://www.hackerrank.com/profile/devandla_raju691)
+&nbsp; • &nbsp;
+[LeetCode](https://leetcode.com/u/devandla_raju6971/)
 
-<br><br>
+<br>
 
-**Hyderabad, India**
+**Build. Learn. Improve. Repeat.**
 
 </div>
